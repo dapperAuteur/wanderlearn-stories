@@ -21,7 +21,7 @@
     "@sentry/nextjs": "^10.69.0",
     "@serwist/next": "^9.5.7",
     "aframe": "^1.7.1",
-    "better-auth": "^1.7.14",
+    "better-auth": "^1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
